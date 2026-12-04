@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>辽宁高考生物 · 考点音频库</title>
+<link rel="stylesheet" href="style.css?v=1796360790">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>辽宁高考生物 · 考点音频库</h1>
+    <p class="sub">2010—2025｜257 道真题｜71 个考点｜先做后讲 · 逐项解析</p>
+  </div>
+  <div class="searchbox">
+    <input id="search" type="search" placeholder="搜索考点、真题关键词…（按 / 聚焦）" autocomplete="off">
+    <span id="hits" class="hits"></span>
+  </div>
+</header>
+<main>
+  <aside class="sidebar" id="sidebar"></aside>
+  <section class="content" id="detail"></section>
+</main>
+<footer class="foot">
+  <span>数据来源：2010—2025 年辽宁高考生物学真题 31 份（空白卷＋解析卷）｜语音为合成音频，仅供学习参考</span>
+  <span id="nowplaying" class="nowplaying"></span>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-mask" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true">
+    <button class="modal-x" data-close aria-label="关闭">×</button>
+    <div class="q-meta" id="qMeta"></div>
+    <div class="q-stem" id="qStem"></div>
+    <div class="q-result" id="qResult"></div>
+    <div class="q-opts" id="qOpts"></div>
+    <div class="q-actions">
+      <button class="btn primary" id="qSubmit">提交答案</button>
+      <button class="btn" id="qReset">重做</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="smodal" hidden>
+  <div class="modal-mask" data-sclose></div>
+  <div class="modal-card" role="dialog" aria-modal="true">
+    <button class="modal-x" data-sclose aria-label="关闭">×</button>
+    <div class="q-meta" id="sMeta"></div>
+    <div class="q-stem" id="sIntro"></div>
+    <div id="sBody"></div>
+  </div>
+</div>
+
+<audio id="player" preload="none"></audio>
+<script src="data.js?v=1796360790"></script>
+<script src="app.js?v=1796360790"></script>
+</body>
+</html>
