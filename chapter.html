@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-store">
+<title>生物章节复习</title>
+<link rel="stylesheet" href="tv.css?v=10">
+<link rel="stylesheet" href="mobile.css?v=10">
+<link rel="stylesheet" href="landscape.css?v=10">
+</head>
+<body>
+<div id="viewport">
+  <div id="stage">
+    <header>
+      <div class="brand">
+        <div class="book" id="bookName"></div>
+        <h1 id="chapterName"></h1>
+      </div>
+      <div class="rightbar">
+        <a class="homebtn" href="index.html">☰ 章节</a>
+        <nav id="tabs"></nav>
+      </div>
+    </header>
+    <main>
+      <aside id="list"></aside>
+      <section id="panel"></section>
+    </main>
+    <footer>
+      <span class="keys">点栏目切换　点选项作答　点设问看答案</span>
+      <span id="now">▶ 点“听老师讲”播放</span>
+      <span class="right"><span id="counter"></span></span>
+    </footer>
+    <audio id="player" preload="auto" playsinline webkit-playsinline></audio>
+    <div id="viewer" class="viewer" aria-hidden="true">
+      <div class="viewer-bar"><span id="viewerTitle">教材原页</span><span class="viewer-tools"><button id="viewerZoom">放大</button><button id="viewerClose">关闭</button></span></div>
+      <div class="viewer-body" id="viewerBody"></div>
+    </div>
+  </div>
+</div>
+<script src="data.js?v=10"></script>
+<script src="app.js?v=10"></script>
+</body>
+</html>
